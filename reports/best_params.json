@@ -1,0 +1,51 @@
+{
+  "dummy": {},
+  "logistic_regression": {
+    "C": 0.5449280398972814
+  },
+  "svm": {
+    "C": 0.04365675958996353,
+    "gamma": 0.0021153513490137755
+  },
+  "random_forest": {
+    "n_estimators": 200,
+    "max_depth": 7,
+    "min_samples_leaf": 20,
+    "max_features": 0.5
+  },
+  "xgboost": {
+    "n_estimators": 200,
+    "learning_rate": 0.01794378433491426,
+    "max_depth": 6,
+    "subsample": 0.6868374945466191,
+    "colsample_bytree": 0.8778878993001318,
+    "min_child_weight": 1.9440727399244278,
+    "reg_lambda": 1.1618221586478201
+  },
+  "lightgbm": {
+    "n_estimators": 200,
+    "learning_rate": 0.02717610751841285,
+    "num_leaves": 15,
+    "min_child_samples": 35,
+    "subsample": 0.7189650921630203,
+    "colsample_bytree": 0.6579798679544233,
+    "reg_lambda": 4.870844146873552,
+    "subsample_freq": 1
+  },
+  "catboost": {
+    "iterations": 200,
+    "learning_rate": 0.02860487988176195,
+    "depth": 7,
+    "l2_leaf_reg": 7.8292489230655
+  },
+  "stacking": {
+    "base_models": [
+      "logistic_regression",
+      "svm",
+      "random_forest",
+      "xgboost",
+      "lightgbm",
+      "catboost"
+    ]
+  }
+}
