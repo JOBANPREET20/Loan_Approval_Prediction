@@ -6,7 +6,7 @@ Following Mitchell et al. (2019), *Model Cards for Model Reporting*.
 - **Developer:** Jobanpreet Gill ([@JOBANPREET20](https://github.com/JOBANPREET20)), 2026.
 - **Model:** calibrated LightGBM, selected from 8 candidates by 5-fold x 3 repeats cross-validated ROC AUC.
 - **Hyper-parameters:** tuned with Optuna (30 trials); see `reports/best_params.json`.
-- **Output:** calibrated probability of Approved and a binary decision at threshold 0.450.
+- **Output:** calibrated probability of Approved and a binary decision at threshold 0.452.
 - **License:** Apache 2.0.
 
 ## Intended use

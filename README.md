@@ -96,13 +96,13 @@ Selected model: **LightGBM** (highest mean CV ROC AUC).
 
 | Model | ROC AUC | PR AUC | Brier score | Balanced accuracy | Sensitivity (recall) | Specificity | F1 score | Fit time (s) |
 |---|---|---|---|---|---|---|---|---|
-| **LightGBM** | 0.761 ± 0.064 | 0.859 ± 0.048 | 0.160 ± 0.021 | 0.687 ± 0.058 | 0.972 ± 0.020 | 0.401 ± 0.116 | 0.866 ± 0.022 | 2.10 |
-| XGBoost | 0.759 ± 0.068 | 0.859 ± 0.049 | 0.164 ± 0.025 | 0.682 ± 0.056 | 0.947 ± 0.033 | 0.418 ± 0.120 | 0.856 ± 0.021 | 6.17 |
-| Stacking Ensemble | 0.754 ± 0.063 | 0.857 ± 0.042 | 0.159 ± 0.023 | 0.688 ± 0.056 | 0.976 ± 0.020 | 0.399 ± 0.111 | 0.868 ± 0.022 | 3.25 |
-| CatBoost | 0.754 ± 0.057 | 0.858 ± 0.038 | 0.164 ± 0.022 | 0.683 ± 0.058 | 0.953 ± 0.028 | 0.414 ± 0.118 | 0.858 ± 0.023 | 0.30 |
-| Random Forest | 0.750 ± 0.068 | 0.856 ± 0.046 | 0.164 ± 0.018 | 0.689 ± 0.056 | 0.982 ± 0.014 | 0.396 ± 0.111 | 0.870 ± 0.022 | 0.32 |
-| SVM (RBF kernel) | 0.733 ± 0.055 | 0.813 ± 0.037 | 0.159 ± 0.024 | 0.689 ± 0.056 | 0.982 ± 0.014 | 0.396 ± 0.111 | 0.870 ± 0.022 | 0.03 |
-| Logistic Regression | 0.726 ± 0.055 | 0.828 ± 0.041 | 0.162 ± 0.023 | 0.691 ± 0.055 | 0.980 ± 0.015 | 0.401 ± 0.109 | 0.870 ± 0.021 | 0.04 |
+| **LightGBM** | 0.761 ± 0.064 | 0.859 ± 0.048 | 0.160 ± 0.021 | 0.687 ± 0.058 | 0.972 ± 0.020 | 0.401 ± 0.116 | 0.866 ± 0.022 | 0.04 |
+| XGBoost | 0.759 ± 0.068 | 0.859 ± 0.049 | 0.164 ± 0.025 | 0.682 ± 0.056 | 0.947 ± 0.033 | 0.418 ± 0.120 | 0.856 ± 0.021 | 0.07 |
+| Stacking Ensemble | 0.754 ± 0.063 | 0.857 ± 0.042 | 0.159 ± 0.023 | 0.688 ± 0.056 | 0.976 ± 0.020 | 0.399 ± 0.111 | 0.868 ± 0.022 | 2.95 |
+| CatBoost | 0.754 ± 0.057 | 0.858 ± 0.038 | 0.164 ± 0.022 | 0.683 ± 0.058 | 0.953 ± 0.028 | 0.414 ± 0.118 | 0.858 ± 0.023 | 0.17 |
+| Random Forest | 0.750 ± 0.068 | 0.856 ± 0.046 | 0.164 ± 0.018 | 0.689 ± 0.056 | 0.982 ± 0.014 | 0.396 ± 0.111 | 0.870 ± 0.022 | 0.20 |
+| SVM (RBF kernel) | 0.733 ± 0.055 | 0.813 ± 0.037 | 0.159 ± 0.024 | 0.689 ± 0.056 | 0.982 ± 0.014 | 0.396 ± 0.111 | 0.870 ± 0.022 | 0.02 |
+| Logistic Regression | 0.726 ± 0.055 | 0.828 ± 0.041 | 0.162 ± 0.023 | 0.691 ± 0.055 | 0.980 ± 0.015 | 0.401 ± 0.109 | 0.870 ± 0.021 | 0.01 |
 | Dummy baseline | 0.500 ± 0.000 | 0.686 ± 0.004 | 0.215 ± 0.002 | 0.500 ± 0.000 | 1.000 ± 0.000 | 0.000 ± 0.000 | 0.814 ± 0.003 | 0.01 |
 
 ### Held-out test set (n=123), 95% bootstrap CI
@@ -117,13 +117,13 @@ Selected model: **LightGBM** (highest mean CV ROC AUC).
 | SVM (RBF kernel) | 0.782 (0.675–0.881) | 0.860 (0.770–0.943) | 0.123 (0.085–0.162) | 0.770 (0.684–0.855) | 0.988 (0.963–1.000) | 0.553 (0.378–0.721) | 0.903 (0.854–0.947) |
 | Logistic Regression | 0.853 (0.770–0.923) | 0.909 (0.841–0.965) | 0.116 (0.082–0.154) | 0.784 (0.698–0.871) | 0.988 (0.963–1.000) | 0.579 (0.406–0.750) | 0.908 (0.860–0.950) |
 | Dummy baseline | 0.500 (0.500–0.500) | 0.691 (0.610–0.772) | 0.214 (0.183–0.244) | 0.500 (0.500–0.500) | 1.000 (1.000–1.000) | 0.000 (0.000–0.000) | 0.817 (0.758–0.872) |
-| **Final: calibrated LightGBM @ threshold 0.450** | 0.785 (0.674–0.883) | 0.855 (0.759–0.933) | 0.136 (0.096–0.179) | 0.778 (0.694–0.864) | 0.976 (0.939–1.000) | 0.579 (0.414–0.744) | 0.902 (0.854–0.945) |
+| **Final: calibrated LightGBM @ threshold 0.452** | 0.785 (0.674–0.883) | 0.855 (0.759–0.933) | 0.136 (0.096–0.179) | 0.778 (0.694–0.864) | 0.976 (0.939–1.000) | 0.579 (0.414–0.744) | 0.902 (0.854–0.945) |
 
 ### Statistical comparison (corrected resampled t-test on CV ROC AUC)
 
 | Comparison | t | p-value |
 |---|---|---|
-| LightGBM vs Dummy baseline | 7.24 | 0.0000 |
+| LightGBM vs Dummy baseline | 7.24 | <0.0001 |
 | LightGBM vs Logistic Regression | 2.09 | 0.0558 |
 | LightGBM vs SVM (RBF kernel) | 0.88 | 0.3963 |
 | LightGBM vs Random Forest | 1.44 | 0.1726 |
@@ -163,7 +163,7 @@ causal effects. The app shows a per-prediction SHAP waterfall for every input.
 git clone https://github.com/JOBANPREET20/Loan_Approval_Prediction.git && cd Loan_Approval_Prediction
 python -m venv .venv && source .venv/bin/activate
 make install     # pip install -r requirements.txt
-make train       # full study: tuning, repeated CV, bootstrap CIs, SHAP (~5 min on 2 CPUs)
+make train       # full study: tuning, repeated CV, bootstrap CIs, SHAP (~2 min on 2 CPUs)
 make test        # unit, data, model and app tests (pytest)
 make app         # streamlit run app.py
 ```
