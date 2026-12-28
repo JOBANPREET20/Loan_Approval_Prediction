@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below, and cite the dataset in `references`.
+title: 'Loan Approval Prediction: a reproducible machine-learning study'
+authors:
+- family-names: Gill
+  given-names: Jobanpreet
+type: software
+license: Apache-2.0
+repository-code: https://github.com/JOBANPREET20/Loan_Approval_Prediction
+keywords:
+- machine learning
+- explainable AI
+- SHAP
+- XGBoost
+- LightGBM
+- CatBoost
+- Optuna
+- consumer credit decisioning
+references:
+- type: dataset
+  title: Loan Prediction Practice Problem (Dream Housing Finance)
+  year: 2016
+  authors:
+  - name: Analytics Vidhya
+  url: https://datahack.analyticsvidhya.com/contest/practice-problem-loan-prediction-iii/

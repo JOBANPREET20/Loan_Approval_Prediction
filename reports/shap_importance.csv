@@ -1,0 +1,12 @@
+,mean_abs_shap
+Credit History Meets Guidelines,0.1900628388789696
+Loan Amount (in thousands),0.04565562365231221
+Property Area,0.042825240648455075
+Applicant Monthly Income,0.031221478086759978
+Co-applicant Monthly Income,0.03102195692398464
+Married,0.029652800949676646
+Education,0.015518310819786269
+Dependents,0.010616061232526187
+Gender,0.0015202058806729614
+Loan Term (months),0.0006277505312181337
+Self Employed,0.0

@@ -1,0 +1,171 @@
+# Experiment configuration for Loan Approval Prediction.
+# Edit and re-run `make train` to reproduce or extend the study.
+title: Loan Approval Prediction
+repo: Loan_Approval_Prediction
+icon: 🏦
+tagline: Predict whether a home loan application is likely to be approved from applicant details.
+theme:
+  primary: '#00b894'
+  secondary: '#55efc4'
+  menu_icon: bank
+task: classification
+seed: 42
+data:
+  path: dataset/loan_data.csv
+  name: Analytics Vidhya Loan Prediction (Dream Housing Finance)
+  url: https://www.kaggle.com/datasets/altruistdelhite04/loan-prediction-problem-dataset
+  domain: consumer credit decisioning
+  population: home-loan applicants of a single Indian housing-finance company
+target:
+  name: Loan_Status
+  label: Loan_Status
+  mapping:
+    Y: 1
+    N: 0
+  positive_label: Approved
+  negative_label: Rejected
+imbalanced: false
+models:
+- dummy
+- logistic_regression
+- svm
+- random_forest
+- xgboost
+- lightgbm
+- catboost
+- stacking
+tuning:
+  n_trials: 30
+  cv_folds: 3
+  timeout_per_model: 900
+evaluation:
+  test_size: 0.2
+  cv_folds: 5
+  cv_repeats: 3
+  primary_metric: roc_auc
+  report_metrics:
+  - roc_auc
+  - pr_auc
+  - brier
+  - balanced_accuracy
+  - sensitivity
+  - specificity
+  - f1
+  n_bootstrap: 1000
+  threshold_strategy: f1
+  decision_curve: false
+explain:
+  n_background: 50
+  n_explain: 150
+fast:
+  models:
+  - dummy
+  - logistic_regression
+  - lightgbm
+  n_trials: 2
+  max_rows: 600
+features:
+- name: Gender
+  label: Gender
+  options:
+  - Male
+  - Female
+  index: 0
+  dtype: categorical
+  widget: select
+- name: Married
+  label: Married
+  options:
+  - 'No'
+  - 'Yes'
+  index: 1
+  dtype: categorical
+  widget: select
+- name: Dependents
+  label: Dependents
+  options:
+  - '0'
+  - '1'
+  - '2'
+  - 3+
+  index: 0
+  dtype: categorical
+  widget: select
+- name: Education
+  label: Education
+  options:
+  - Graduate
+  - Not Graduate
+  index: 0
+  dtype: categorical
+  widget: select
+- name: Self_Employed
+  label: Self Employed
+  options:
+  - 'No'
+  - 'Yes'
+  index: 0
+  dtype: categorical
+  widget: select
+- name: ApplicantIncome
+  label: Applicant Monthly Income
+  min: 150
+  max: 81000
+  value: 3812
+  step: 1
+  dtype: numeric
+  widget: number
+- name: CoapplicantIncome
+  label: Co-applicant Monthly Income
+  min: 0.0
+  max: 41700.0
+  value: 1200.0
+  step: 100.0
+  format: '%.0f'
+  dtype: numeric
+  widget: number
+- name: LoanAmount
+  label: Loan Amount (in thousands)
+  min: 9
+  max: 700
+  value: 128
+  step: 1
+  dtype: numeric
+  widget: number
+- name: Loan_Amount_Term
+  label: Loan Term (months)
+  options:
+  - 12
+  - 36
+  - 60
+  - 84
+  - 120
+  - 180
+  - 240
+  - 300
+  - 360
+  - 480
+  index: 8
+  dtype: numeric
+  widget: select
+- name: Credit_History
+  label: Credit History Meets Guidelines
+  options:
+    'Yes': 1.0
+    'No': 0.0
+  dtype: numeric
+  widget: select
+- name: Property_Area
+  label: Property Area
+  options:
+  - Urban
+  - Rural
+  - Semiurban
+  index: 2
+  dtype: categorical
+  widget: select
+app:
+  positive_text: Loan is likely to be APPROVED ✅
+  negative_text: Loan is likely to be REJECTED ❌
+  positive_is_good: true
+  proba_label: Approval probability
